@@ -21,13 +21,28 @@ Some of the technologies (languages, frameworks, libs, db, os and other tools an
 
 ### 📈 Last 12 months
 
-Share of the code I changed in my own commits, Dec 2025 – Dec 2026:
+Share of the code I changed in my own commits, Dec 2025 – Dec 2026.
+
+#### 💼 Work
 
 ![Python 65%](https://img.shields.io/badge/Python-65%25-3776AB?logo=python&logoColor=white)
 ![TypeScript 23%](https://img.shields.io/badge/TypeScript-23%25-3178C6?logo=typescript&logoColor=white)
 ![HTML 8%](https://img.shields.io/badge/HTML-8%25-E34F26?logo=html5&logoColor=white)
 ![Terraform 2%](https://img.shields.io/badge/Terraform-2%25-844FBA?logo=terraform&logoColor=white)
 ![SCSS 2%](https://img.shields.io/badge/SCSS-2%25-CC6699?logo=sass&logoColor=white)
+
+#### 🎮 Side projects
+
+Markdown/JSON excluded.
+
+![JavaScript 68%](https://img.shields.io/badge/JavaScript-68%25-F7DF1E?logo=javascript&logoColor=black)
+![HTML 17%](https://img.shields.io/badge/HTML-17%25-E34F26?logo=html5&logoColor=white)
+![Python 11%](https://img.shields.io/badge/Python-11%25-3776AB?logo=python&logoColor=white)
+![TypeScript 2%](https://img.shields.io/badge/TypeScript-2%25-3178C6?logo=typescript&logoColor=white)
+![CSS 1%](https://img.shields.io/badge/CSS-1%25-1572B6?logo=css3&logoColor=white)
+![Shell 1%](https://img.shields.io/badge/Shell-1%25-4EAA25?logo=gnubash&logoColor=white)
+
+🕹️ [Manezinho Game](https://manezinho-game.netlify.app/) (a Floripa platformer) · 🍝 [Lasagna Ipsum](https://lasagna-ipsum.netlify.app/)
 
 ### 💬 Languages
 
@@ -46,6 +61,8 @@ Share of the code I changed in my own commits, Dec 2025 – Dec 2026:
 [![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=white&style=flat)](https://reactjs.org/)
 [![AntDesign](https://img.shields.io/badge/Ant%20Design-1890FF?style=for-the-badge&logo=antdesign&logoColor=white&style=flat)](https://ant.design/)
 [![MaterialUI](https://img.shields.io/badge/Material%20UI-007FFF?style=for-the-badge&logo=mui&logoColor=white&style=flat)](https://mui.com/)
+[![Phaser](https://img.shields.io/badge/-Phaser-8B5CF6?logoColor=white&style=flat)](https://phaser.io/)
+[![Three.js](https://img.shields.io/badge/-Three.js-000000?logo=threedotjs&logoColor=white&style=flat)](https://threejs.org/)
 
 ### ⚙️ Backend & Data
 
@@ -73,6 +90,7 @@ Share of the code I changed in my own commits, Dec 2025 – Dec 2026:
 [![Terraform](https://img.shields.io/badge/-Terraform-844FBA?logo=terraform&logoColor=white&style=flat)](https://www.terraform.io/)
 [![AWS](https://img.shields.io/badge/-AWS-FF9900?style=flat)](https://aws.amazon.com/)
 [![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white&style=flat)](https://github.com/features/actions)
+[![Netlify](https://img.shields.io/badge/-Netlify-00C7B7?logo=netlify&logoColor=white&style=flat)](https://www.netlify.com/)
 [![Claude Code](https://img.shields.io/badge/-Claude%20Code-D97757?logo=claude&logoColor=white&style=flat)](https://claude.com/claude-code)
 [![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white&style=flat)](https://git-scm.com/)
 [![Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white&style=flat)](https://github.com/)
