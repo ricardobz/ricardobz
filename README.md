@@ -42,7 +42,7 @@ Markdown/JSON excluded.
 ![CSS 1%](https://img.shields.io/badge/CSS-1%25-1572B6?logo=css3&logoColor=white)
 ![Shell 1%](https://img.shields.io/badge/Shell-1%25-4EAA25?logo=gnubash&logoColor=white)
 
-🕹️ [Manezinho Game](https://manezinho-game.netlify.app/) (a Floripa platformer) · 🍝 [Lasagna Ipsum](https://lasagna-ipsum.netlify.app/)
+🕹️ [Manezinho Game](https://manezinho-game.netlify.app/) (a Floripa platformer) · 🍝 [Lasagna Ipsum](https://lasagna-ipsum.netlify.app/) · 🔥 [bonfire](https://github.com/ricardobz/bonfire) (a "Strava for devs" a card of Claude Code usage)
 
 ### 💬 Languages
 
